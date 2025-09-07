@@ -233,14 +233,14 @@ const heroMedia = {
 };
 
 const galleryImages: string[] = [
-  "/gallery/gallery-1.jpg",
-  "/gallery/gallery-2.jpg",
+  "/gallery/gallery-1.JPG",
+  "/gallery/gallery-2.JPG",
   "/gallery/gallery-3.jpg",
   "/gallery/gallery-4.jpg",
-  "/gallery/gallery-5.jpg",
-  "/gallery/gallery-6.jpg",
-  "/gallery/gallery-7.jpg",
-  "/gallery/gallery-8.jpg",
+  "/gallery/gallery-5.JPG",
+  "/gallery/gallery-6.JPG",
+  "/gallery/gallery-7.JPG",
+  "/gallery/gallery-8.JPG",
 ];
 
 const spotlightMedia = [
@@ -248,28 +248,28 @@ const spotlightMedia = [
     name: "@m3_midwest",
     car: "BMW M3",
     stars: 5,
-    image: "/spotlights/spotlight-1.jpg",
+    image: "/spotlights/spotlight-1.JPG",
     quote: "Crown dialed in my front PPF + full ceramic. Beads for days.",
   },
   {
     name: "@chicityr8",
     car: "Audi R8",
     stars: 5,
-    image: "/spotlights/spotlight-2.jpg",
+    image: "/spotlights/spotlight-2.JPG",
     quote: "New forged wheels + satin wrap totally transformed the car.",
   },
   {
     name: "@fleet_elkgrove",
     car: "Transit 350 Fleet",
     stars: 5,
-    image: "/spotlights/spotlight-3.jpg",
+    image: "/spotlights/spotlight-3.JPG",
     quote: "Delivery van graphics start to finish. Fast and on brand.",
   },
 ];
 
 const forgedImages: string[] = [
-  "/forged/forged-1.jpg", // DSC03747.jpg
-  "/forged/forged-2.jpg", // DSC03820.jpg
+  "/forged/forged-1.JPG", // DSC03747.jpg
+  "/forged/forged-2.JPG", // DSC03820.jpg
   "/forged/forged-3.jpg", // DSC05001.jpg
 ];
 
